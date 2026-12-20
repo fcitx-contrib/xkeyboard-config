@@ -30,8 +30,10 @@
 default partial alphanumeric_keys modifier_keys
 xkb_symbols "sun_type6_suncompat" {
 
-	include "inet(evdev)"
-	include "sun_vndr/us(sunbasic)"
+    include "inet(evdev)"
+    include "sun_vndr/us(sunbasic)"
+
+    name[Group1] = "Japanese (Sun Type 6/7)";
 
     key <AE13> { [ backslash, bar       ], [ prolongedsound     ]       };
     key <AE01> { [ 1, exclam       ], [ kana_NU        ]   };

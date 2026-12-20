@@ -59,9 +59,9 @@ xkb_symbols "basic" {
 partial alphanumeric_keys
 xkb_symbols "zawgyi" {
 
-	name[Group1]="Burmese (Zawgyi)";
-
 	include "mm(tilde_latch)"
+
+	name[Group1]="Burmese (Zawgyi)";
 
 	key <AE01> {[ U1041, U100D, U100E, U106F ]};
 	key <AE02> {[ U1042, U1091, U106D ]};
@@ -300,9 +300,9 @@ xkb_symbols "shn" {
 partial alphanumeric_keys
 xkb_symbols "zgt" {
 
-	name[Group1]="Shan (Zawgyi)";
-
 	include "mm(tilde_latch)"
+
+	name[Group1]="Shan (Zawgyi)";
 
 	key <AE01> {[  U1041,       U100D,    U100E,    U106F  ]};
 	key <AE02> {[  U1042,       U1091,    U106D            ]};
@@ -361,8 +361,9 @@ xkb_symbols "zgt" {
 // https://laitei.dev
 partial alphanumeric_keys
 xkb_symbols "mara" {
-    name[Group1]= "Mara";
     include "latin"
+
+    name[Group1]= "Mara";
 
     // Map Q to â / Â
     key <AD01> { [ acircumflex, Acircumflex ] };

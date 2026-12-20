@@ -10,24 +10,24 @@
 default partial alphanumeric_keys
 xkb_symbols "basic" {
 
-    name[Group1]= "Serbian";
-
     include "rs(cyrlevel3)"
     include "rs(common)"
     include "rs(cyralpha)"
     include "level3(ralt_switch)"
+
+    name[Group1]= "Serbian";
 };
 
 partial alphanumeric_keys
 xkb_symbols "latin" {
-
-    name[Group1]= "Serbian (Latin)";
 
     include "latin(type3)"
     include "rs(latalpha)"
     include "rs(latlevel3)"
     include "rs(common)"
     include "level3(ralt_switch)"
+
+    name[Group1]= "Serbian (Latin)";
 };
 
 partial alphanumeric_keys

@@ -60,7 +60,6 @@ xkb_symbols "qwerty" {
 // and with dead key support
 partial
 xkb_symbols "101_qwertz_comma_dead" {
-    name[Group1] = "Hungarian (QWERTZ, 101-key, comma, dead keys)";
     include "latin"
     include "hu(def_101)"
     include "hu(def_qwertz)"
@@ -68,6 +67,7 @@ xkb_symbols "101_qwertz_comma_dead" {
     include "hu(def_dead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTZ, 101-key, comma, dead keys)";
 };
 
 // 101_qwertz_comma_nodead
@@ -76,7 +76,6 @@ xkb_symbols "101_qwertz_comma_dead" {
 // and without dead key support
 partial
 xkb_symbols "101_qwertz_comma_nodead" {
-    name[Group1] = "Hungarian (QWERTZ, 101-key, comma, no dead keys)";
     include "latin"
     include "hu(def_101)"
     include "hu(def_qwertz)"
@@ -84,6 +83,7 @@ xkb_symbols "101_qwertz_comma_nodead" {
     include "hu(def_nodead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTZ, 101-key, comma, no dead keys)";
 };
 
 // 101_qwertz_dot_dead
@@ -92,7 +92,6 @@ xkb_symbols "101_qwertz_comma_nodead" {
 // and with dead key support
 partial
 xkb_symbols "101_qwertz_dot_dead" {
-    name[Group1] = "Hungarian (QWERTZ, 101-key, dot, dead keys)";
     include "latin"
     include "hu(def_101)"
     include "hu(def_qwertz)"
@@ -100,6 +99,7 @@ xkb_symbols "101_qwertz_dot_dead" {
     include "hu(def_dead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTZ, 101-key, dot, dead keys)";
 };
 
 // 101_qwertz_dot_nodead
@@ -108,7 +108,6 @@ xkb_symbols "101_qwertz_dot_dead" {
 // and without dead key support
 partial
 xkb_symbols "101_qwertz_dot_nodead" {
-    name[Group1] = "Hungarian (QWERTZ, 101-key, dot, no dead keys)";
     include "latin"
     include "hu(def_101)"
     include "hu(def_qwertz)"
@@ -116,6 +115,7 @@ xkb_symbols "101_qwertz_dot_nodead" {
     include "hu(def_nodead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTZ, 101-key, dot, no dead keys)";
 };
 
 // 101_qwerty_comma_dead
@@ -124,7 +124,6 @@ xkb_symbols "101_qwertz_dot_nodead" {
 // and with dead key support
 partial
 xkb_symbols "101_qwerty_comma_dead" {
-    name[Group1] = "Hungarian (QWERTY, 101-key, comma, dead keys)";
     include "latin"
     include "hu(def_101)"
     include "hu(def_qwerty)"
@@ -132,6 +131,7 @@ xkb_symbols "101_qwerty_comma_dead" {
     include "hu(def_dead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTY, 101-key, comma, dead keys)";
 };
 
 // 101_qwerty_comma_nodead
@@ -140,7 +140,6 @@ xkb_symbols "101_qwerty_comma_dead" {
 // and without dead key support
 partial
 xkb_symbols "101_qwerty_comma_nodead" {
-    name[Group1] = "Hungarian (QWERTY, 101-key, comma, no dead keys)";
     include "latin"
     include "hu(def_101)"
     include "hu(def_qwerty)"
@@ -148,6 +147,7 @@ xkb_symbols "101_qwerty_comma_nodead" {
     include "hu(def_nodead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTY, 101-key, comma, no dead keys)";
 };
 
 // 101_qwerty_dot_dead
@@ -156,7 +156,6 @@ xkb_symbols "101_qwerty_comma_nodead" {
 // and with dead key support
 partial
 xkb_symbols "101_qwerty_dot_dead" {
-    name[Group1] = "Hungarian (QWERTY, 101-key, dot, dead keys)";
     include "latin"
     include "hu(def_101)"
     include "hu(def_qwerty)"
@@ -164,6 +163,7 @@ xkb_symbols "101_qwerty_dot_dead" {
     include "hu(def_dead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTY, 101-key, dot, dead keys)";
 };
 
 // 101_qwerty_dot_nodead
@@ -172,7 +172,6 @@ xkb_symbols "101_qwerty_dot_dead" {
 // and without dead key support
 partial
 xkb_symbols "101_qwerty_dot_nodead" {
-    name[Group1] = "Hungarian (QWERTY, 101-key, dot, no dead keys)";
     include "latin"
     include "hu(def_101)"
     include "hu(def_qwerty)"
@@ -180,6 +179,7 @@ xkb_symbols "101_qwerty_dot_nodead" {
     include "hu(def_nodead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTY, 101-key, dot, no dead keys)";
 };
 
 // 102_qwertz_comma_dead
@@ -188,7 +188,6 @@ xkb_symbols "101_qwerty_dot_nodead" {
 // and with dead key support
 partial
 xkb_symbols "102_qwertz_comma_dead" {
-    name[Group1] = "Hungarian (QWERTZ, 102-key, comma, dead keys)";
     include "latin"
     include "hu(def_102)"
     include "hu(def_qwertz)"
@@ -196,6 +195,7 @@ xkb_symbols "102_qwertz_comma_dead" {
     include "hu(def_dead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTZ, 102-key, comma, dead keys)";
 };
 
 // 102_qwertz_comma_nodead
@@ -204,7 +204,6 @@ xkb_symbols "102_qwertz_comma_dead" {
 // and without dead key support
 partial
 xkb_symbols "102_qwertz_comma_nodead" {
-    name[Group1] = "Hungarian (QWERTZ, 102-key, comma, no dead keys)";
     include "latin"
     include "hu(def_102)"
     include "hu(def_qwertz)"
@@ -212,6 +211,7 @@ xkb_symbols "102_qwertz_comma_nodead" {
     include "hu(def_nodead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTZ, 102-key, comma, no dead keys)";
 };
 
 // 102_qwertz_dot_dead
@@ -220,7 +220,6 @@ xkb_symbols "102_qwertz_comma_nodead" {
 // and with dead key support
 partial
 xkb_symbols "102_qwertz_dot_dead" {
-    name[Group1] = "Hungarian (QWERTZ, 102-key, dot, dead keys)";
     include "latin"
     include "hu(def_102)"
     include "hu(def_qwertz)"
@@ -228,6 +227,7 @@ xkb_symbols "102_qwertz_dot_dead" {
     include "hu(def_dead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTZ, 102-key, dot, dead keys)";
 };
 
 // 102_qwertz_dot_nodead
@@ -236,7 +236,6 @@ xkb_symbols "102_qwertz_dot_dead" {
 // and without dead key support
 partial
 xkb_symbols "102_qwertz_dot_nodead" {
-    name[Group1] = "Hungarian (QWERTZ, 102-key, dot, no dead keys)";
     include "latin"
     include "hu(def_102)"
     include "hu(def_qwertz)"
@@ -244,6 +243,7 @@ xkb_symbols "102_qwertz_dot_nodead" {
     include "hu(def_nodead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTZ, 102-key, dot, no dead keys)";
 };
 
 // 102_qwerty_comma_dead
@@ -252,7 +252,6 @@ xkb_symbols "102_qwertz_dot_nodead" {
 // and with dead key support
 partial
 xkb_symbols "102_qwerty_comma_dead" {
-    name[Group1] = "Hungarian (QWERTY, 102-key, comma, dead keys)";
     include "latin"
     include "hu(def_102)"
     include "hu(def_qwerty)"
@@ -260,6 +259,7 @@ xkb_symbols "102_qwerty_comma_dead" {
     include "hu(def_dead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTY, 102-key, comma, dead keys)";
 };
 
 // 102_qwerty_comma_nodead
@@ -268,7 +268,6 @@ xkb_symbols "102_qwerty_comma_dead" {
 // and without dead key support
 partial
 xkb_symbols "102_qwerty_comma_nodead" {
-    name[Group1] = "Hungarian (QWERTY, 102-key, comma, no dead keys)";
     include "latin"
     include "hu(def_102)"
     include "hu(def_qwerty)"
@@ -276,6 +275,7 @@ xkb_symbols "102_qwerty_comma_nodead" {
     include "hu(def_nodead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTY, 102-key, comma, no dead keys)";
 };
 
 // 102_qwerty_dot_dead
@@ -284,7 +284,6 @@ xkb_symbols "102_qwerty_comma_nodead" {
 // and with dead key support
 partial
 xkb_symbols "102_qwerty_dot_dead" {
-    name[Group1] = "Hungarian (QWERTY, 102-key, dot, dead keys)";
     include "latin"
     include "hu(def_102)"
     include "hu(def_qwerty)"
@@ -292,6 +291,7 @@ xkb_symbols "102_qwerty_dot_dead" {
     include "hu(def_dead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTY, 102-key, dot, dead keys)";
 };
 
 // 102_qwerty_dot_nodead
@@ -300,7 +300,6 @@ xkb_symbols "102_qwerty_dot_dead" {
 // and without dead key support
 partial
 xkb_symbols "102_qwerty_dot_nodead" {
-    name[Group1] = "Hungarian (QWERTY, 102-key, dot, no dead keys)";
     include "latin"
     include "hu(def_102)"
     include "hu(def_qwerty)"
@@ -308,6 +307,7 @@ xkb_symbols "102_qwerty_dot_nodead" {
     include "hu(def_nodead)"
     include "hu(def_common)"
     include "level3(ralt_switch)"
+    name[Group1] = "Hungarian (QWERTY, 102-key, dot, no dead keys)";
 };
 
 // Partial layouts
@@ -459,11 +459,11 @@ xkb_symbols "def_common" {
 // Old Hungarian layout for ligatures
 partial alphanumeric_keys
 xkb_symbols "oldhunlig" {
-    name[Group1]="Old Hungarian (for ligatures)";
     include "hu(oldhun_base)"
     include "hu(oldhun_lig)"
     include "hu(oldhun_magic_numpad)"
     include "level3(ralt_switch)"
+    name[Group1]="Old Hungarian (for ligatures)";
 };
 
 // The base Old Hungarian keys
@@ -577,25 +577,24 @@ xkb_symbols "oldhun_lig" {
 // Old Hungarian layouts for Carpathian Highlands' users
 partial alphanumeric_keys
 xkb_symbols "oldhun_sk_sh" {
-    name[Group1] = "Old Hungarian (Carpathian Highlands, S as Sh)";
     include "hu(ohu_sk_fullcaps_req)"
     include "hu(ohu_sk_nocaps_req)"
     include "hu(ohu_sk_semicaps_req)"
     include "hu(oldhun_magic_numpad)"
     include "hu(SK_Sh)"
     include "level3(ralt_switch)"
-
+    name[Group1] = "Old Hungarian (Carpathian Highlands, S as Sh)";
 };
 
 partial alphanumeric_keys
 xkb_symbols "oldhun_sk_sz" {
-    name[Group1] = "Old Hungarian (Carpathian Highlands, S as Sz)";
     include "hu(ohu_sk_fullcaps_req)"
     include "hu(ohu_sk_nocaps_req)"
     include "hu(ohu_sk_semicaps_req)"
     include "hu(oldhun_magic_numpad)"
     include "hu(SK_Sz)"
     include "level3(ralt_switch)"
+    name[Group1] = "Old Hungarian (Carpathian Highlands, S as Sz)";
 };
 
 hidden partial alphanumeric_keys

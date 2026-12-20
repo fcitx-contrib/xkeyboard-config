@@ -1142,9 +1142,9 @@ xkb_symbols "phonetic_mac" {
 partial alphanumeric_keys
 xkb_symbols "ruchey_ru" {
 
-    name[Group1]= "Russian (engineering, RU)";
-
     include "ru(common)"
+
+    name[Group1]= "Russian (engineering, RU)";
 
     key <TLDE> { [ NoSymbol,   NoSymbol,          grave, VoidSymbol ] };
 
@@ -1378,9 +1378,9 @@ xkb_symbols "diktor" {
 partial alphanumeric_keys
 xkb_symbols "ruintl_ru" {
 
-    name[Group1]= "Russian (international, RU)";
-
     include "ru(common)"
+
+    name[Group1]= "Russian (international, RU)";
 
     key <TLDE> { [ NoSymbol,   NoSymbol,          grave, U0301 ] };
     key <AE01> { [ NoSymbol,     exclam,          U20BD, onesuperior ] };
@@ -1438,9 +1438,9 @@ xkb_symbols "ruintl_ru" {
 partial alphanumeric_keys
 xkb_symbols "ruintl_en" {
 
-    name[Group1]= "Russian (international, EN)";
-
     include "us(basic)"
+
+    name[Group1]= "Russian (international, EN)";
 
     key <TLDE> { [ dead_grave, dead_acute,        grave, U0301 ] };
     key <AE01> { [ NoSymbol,     exclam,     exclamdown, onesuperior ] };

@@ -77,8 +77,8 @@ xkb_symbols "unicodeus" {
 partial alphanumeric_keys
 xkb_symbols "glag" {
 
-    name[Group1]= "Croatian (Glagolitic)";
     include "rs(common)"
+    name[Group1]= "Croatian (Glagolitic)";
 
     key <TLDE> { [ any,     any,     U2C55,     U2C25       ] };
     key <AE01> { [ any,     any,     U0484                  ] };
@@ -141,8 +141,8 @@ xkb_symbols "glag" {
 partial alphanumeric_keys
 xkb_symbols "glagyz" {
 
-    name[Group1]= "Croatian (Glagolitic, Zemlja and Jeru swapped)";
     include "hr(glag)"
+    name[Group1]= "Croatian (Glagolitic, Zemlja and Jeru swapped)";
 
     key <AB01> { [ U2C38,   U2C08,   U2C37,     U2C07       ] }; // z
     key <AD06> { [ U2C4F,   U2C1F,   U2C56,     U2C26       ] }; // y (ъ)
