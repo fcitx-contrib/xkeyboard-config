@@ -470,7 +470,6 @@ xkb_symbols "oldhunlig" {
 // In the remarks you can read characters displayed only Unicode point
 hidden partial alphanumeric_keys
 xkb_symbols "oldhun_base" {
-    key.type[Group1]="FOUR_LEVEL_ALPHABETIC";
     key <AD01> {[ U10CCE, U10C8E, backslash ]};
 //Old-Hungarian gy, Gy
     key <AD02> {[ U10CF0, U10CB0 ]};
@@ -546,8 +545,7 @@ xkb_symbols "oldhun_base" {
 // In the remarks you can read characters displayed only Unicode point
 hidden partial alphanumeric_keys
 xkb_symbols "oldhun_lig" {
-    key.type[Group1]="FOUR_LEVEL_ALPHABETIC";
-	key <TLDE> {[ U200D, U200F, U200C, 0 ]};
+    key <TLDE> {[ U200D, U200F, U200C, 0 ]};
 //Zero-width-joiner,Right to left mark, Zero-width-non-joiner
 //Zero-width-joiner and Zero-width-non-joiner are reqired for ligatures
     key <AE01> {[ U10CFA, apostrophe, U2E42, 1 ]};
@@ -580,14 +578,10 @@ xkb_symbols "oldhun_lig" {
 partial alphanumeric_keys
 xkb_symbols "oldhun_sk_sh" {
     name[Group1] = "Old Hungarian (Carpathian Highlands, S as Sh)";
-    key.type[Group1] = "FOUR_LEVEL_ALPHABETIC";
     include "hu(ohu_sk_fullcaps_req)"
-    key.type[Group1] = "FOUR_LEVEL";
     include "hu(ohu_sk_nocaps_req)"
-    key.type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC";
     include "hu(ohu_sk_semicaps_req)"
     include "hu(oldhun_magic_numpad)"
-    key.type[Group1] = "FOUR_LEVEL_ALPHABETIC";
     include "hu(SK_Sh)"
     include "level3(ralt_switch)"
 
@@ -596,28 +590,24 @@ xkb_symbols "oldhun_sk_sh" {
 partial alphanumeric_keys
 xkb_symbols "oldhun_sk_sz" {
     name[Group1] = "Old Hungarian (Carpathian Highlands, S as Sz)";
-    key.type[Group1] = "FOUR_LEVEL_ALPHABETIC";
     include "hu(ohu_sk_fullcaps_req)"
-    key.type[Group1] = "FOUR_LEVEL";
     include "hu(ohu_sk_nocaps_req)"
-    key.type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC";
     include "hu(ohu_sk_semicaps_req)"
     include "hu(oldhun_magic_numpad)"
-    key.type[Group1] = "FOUR_LEVEL_ALPHABETIC";
     include "hu(SK_Sz)"
     include "level3(ralt_switch)"
 };
 
 hidden partial alphanumeric_keys
 xkb_symbols "SK_Sh"{
- key <AC02> { [     U10CE4,     U10CA4,     U10CE1,     U10CA1 ] };
+    key <AC02> { [     U10CE4,     U10CA4,     U10CE1,     U10CA1 ] };
     // Old Hungarian small and capital S, Emp
 
 };
 
 hidden partial alphanumeric_keys
 xkb_symbols "SK_Sz"{
- key <AC02> { [     U10CE5,     U10CA5,     U10CE1,     U10CA1 ] };
+    key <AC02> { [     U10CE5,     U10CA5,     U10CE1,     U10CA1 ] };
     // Old Hungarian small and capital Sz, Emp
 
 };
